@@ -148,4 +148,13 @@ Senior Full Stack Developer · Programador autodidacta
 
     [:octicons-arrow-right-24: Ver temario](fundamentos-de-redes-y-comunicaciones-digitales.md)
 
+-   :material-archive-clock: __Blog NomikOS (2009–2014)__
+
+    ---
+
+    El blog que escribí antes de la era de la IA: Linux, PHP, bash y desarrollo web.
+    Unos 200 posts recuperados de la Wayback Machine.
+
+    [:octicons-arrow-right-24: Entrar](blog-nomikos/index.md)
+
 </div>

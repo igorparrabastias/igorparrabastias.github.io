@@ -1,0 +1,3 @@
+/* El título del sidebar ya es el enlace a Inicio (overrides/partials/nav.html):
+   se oculta el primer ítem del menú ("Inicio") para no repetirlo. */
+.md-nav--primary > .md-nav__list > .md-nav__item:first-child { display: none; }
